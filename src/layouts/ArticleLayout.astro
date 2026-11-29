@@ -93,7 +93,15 @@ const back =
             <SystemDiagram diagram={diagram} />
           </div>
         )
-      }<slot />
+      }<slot /><footer class="study-end">
+        <p class="kicker">Keep reading</p><div class="study-end-actions">
+          <a class="action" href={back.href}>
+            More {back.label.toLowerCase()} <span aria-hidden="true">↗</span>
+          </a><a class="action primary" href="mailto:dhuson@davidhuson.dev">
+            Get in touch
+          </a>
+        </div>
+      </footer>
     </article>
   </div>
 </BaseLayout>
